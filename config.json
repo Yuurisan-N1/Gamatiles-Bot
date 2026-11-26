@@ -1,0 +1,11 @@
+{
+  "settings": {
+    "sleep_seconds": 3600
+  },
+  "buy": {
+    "min_amount_eth": 0.001,
+    "max_amount_eth": 0.005,
+    "min_buys": 1,
+    "max_buys": 3
+  }
+}
